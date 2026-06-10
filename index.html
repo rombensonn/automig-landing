@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="АвтоМиг в Электростали: ремонт, техническое обслуживание, диагностика, замена масла и запись через форму.">
+  <title>АвтоМиг — автосервис в микрорайоне Восточный</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="./images/hero-workshop.webp" as="image">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner glass-shell">
+      <a class="brand" href="#top" aria-label="АвтоМиг, перейти к началу страницы">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span>
+          <span class="brand-name">АвтоМиг</span>
+          <span class="brand-caption">Электросталь, мкр. Восточный</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#proof">Отзывы</a>
+        <a href="#details">Работы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="header-phone glass-action" href="tel:+79205319860">+7 (920) 531-98-60</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-wash" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Автосервис каждый день с 10:00 до 22:00</p>
+          <h1 id="hero-title">Ремонт начинается не с догадок, а с диагностики</h1>
+          <p class="hero-text">
+            В карточке Яндекс Карт указаны рейтинг 4,4, 8 оценок и 8 отзывов. Через форму можно заранее описать проблему, выбрать услугу и оставить телефон для связи.
+          </p>
+
+          <div class="hero-actions" aria-label="Основные действия">
+            <a class="btn btn-primary" href="#booking">Записаться через форму</a>
+            <a class="btn btn-secondary" href="tel:+79205319860">Позвонить</a>
+          </div>
+
+          <dl class="trust-grid" aria-label="Ключевые факты">
+            <div class="glass-card" data-tilt>
+              <dt>Рейтинг</dt>
+              <dd>4,4</dd>
+              <span>8 оценок</span>
+            </div>
+            <div class="glass-card" data-tilt>
+              <dt>График</dt>
+              <dd>10:00–22:00</dd>
+              <span>ежедневно</span>
+            </div>
+            <div class="glass-card" data-tilt>
+              <dt>Адрес</dt>
+              <dd>мкр. Восточный</dd>
+              <span>Электросталь</span>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="booking-panel glass-panel" id="booking" aria-labelledby="booking-title" data-tilt>
+          <div class="panel-heading">
+            <p class="eyebrow">Запись без звонка</p>
+            <h2 id="booking-title">Опишите поломку до визита</h2>
+            <p>Сервис увидит услугу, телефон и комментарий.</p>
+          </div>
+
+          <form class="booking-form" id="bookingForm" action="form.php" method="post" novalidate>
+            <input type="text" name="website" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-field">
+              <label for="name">Имя <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" id="nameError" role="alert"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Телефон <span aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+              <p class="field-error" id="phoneError" role="alert"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="service">Что нужно сделать <span aria-hidden="true">*</span></label>
+              <select id="service" name="service" required>
+                <option value="">Выберите услугу</option>
+                <option value="Ремонт ДВС">Ремонт ДВС</option>
+                <option value="Техническое обслуживание">Техническое обслуживание</option>
+                <option value="Замена масла АКПП">Замена масла АКПП</option>
+                <option value="Замена масла в Двигателе">Замена масла в Двигателе</option>
+                <option value="Компьютерная диагностика">Компьютерная диагностика</option>
+                <option value="Диагностика авто">Диагностика авто</option>
+                <option value="Другое из карточки АвтоМиг">Другое из карточки АвтоМиг</option>
+              </select>
+              <p class="field-error" id="serviceError" role="alert"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="preferredTime">Когда удобно приехать</label>
+              <input id="preferredTime" name="preferred_time" type="text" autocomplete="off" placeholder="Например: сегодня после 18:00">
+            </div>
+
+            <div class="form-field form-field-wide">
+              <label for="message">Что произошло с автомобилем</label>
+              <textarea id="message" name="message" rows="3" placeholder="Например: стук в ходовой, не работает ABS, нужно заменить масло"></textarea>
+            </div>
+
+            <label class="consent">
+              <input id="consent" name="consent" type="checkbox" value="yes" required>
+              <span>Согласен на обработку данных для связи по заявке <span aria-hidden="true">*</span></span>
+            </label>
+            <p class="field-error" id="consentError" role="alert"></p>
+
+            <button class="btn btn-primary form-submit" type="submit">Отправить заявку</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section service-section" id="services" aria-labelledby="services-title">
+      <div class="container split-layout">
+        <div class="section-heading sticky-heading">
+          <p class="eyebrow">Услуги из карточки</p>
+          <h2 id="services-title">Цены на основные работы видны до записи</h2>
+          <p>Ниже перечислены позиции и суммы, которые переданы из Яндекс Карт.</p>
+
+          <figure class="diagnostic-figure glass-panel" data-tilt>
+            <img src="./images/diagnostics.webp" alt="Диагностическое оборудование у открытого моторного отсека" loading="lazy" width="724" height="543">
+          </figure>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card glass-card" data-tilt>
+            <div class="service-meta">Ремонт</div>
+            <h3>Ремонт ДВС</h3>
+            <p>Ремонт двигателей любой сложности под ключ.</p>
+            <strong>1000 ₽</strong>
+          </article>
+
+          <article class="service-card glass-card" data-tilt>
+            <div class="service-meta">Ремонт</div>
+            <h3>Техническое обслуживание</h3>
+            <p>Техническое обслуживание Вашего авто.</p>
+            <strong>1500 ₽</strong>
+          </article>
+
+          <article class="service-card glass-card" data-tilt>
+            <div class="service-meta">Ремонт</div>
+            <h3>Замена масла АКПП</h3>
+            <p>Полная или частичная замена масла в автоматической коробке передач.</p>
+            <strong>3000 ₽</strong>
+          </article>
+
+          <article class="service-card glass-card" data-tilt>
+            <div class="service-meta">Ремонт</div>
+            <h3>Замена масла в Двигателе</h3>
+            <p>Замена масла в Двигателе.</p>
+            <strong>1500 ₽</strong>
+          </article>
+
+          <article class="service-card glass-card" data-tilt>
+            <div class="service-meta">Диагностика</div>
+            <h3>Компьютерная диагностика</h3>
+            <p>Компьютерная диагностика Вашего авто производится профессиональным оборудованием.</p>
+            <strong>1000 ₽</strong>
+          </article>
+
+          <article class="service-card glass-card" data-tilt>
+            <div class="service-meta">Диагностика</div>
+            <h3>Диагностика авто</h3>
+            <p>Диагностика ходовой части вашего авто.</p>
+            <strong>1000 ₽</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section proof-section" id="proof" aria-labelledby="proof-title">
+      <div class="proof-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-heading proof-heading glass-panel">
+          <p class="eyebrow">Отзывы клиентов</p>
+          <h2 id="proof-title">Клиенты отмечают быстрый поиск причины</h2>
+          <p>Публикуются только отзывы из переданных данных. Есть и замечание о цене — его не скрываем.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card glass-card" data-tilt>
+            <div class="review-top">
+              <h3>Сергей Закора</h3>
+              <span>4 февраля</span>
+            </div>
+            <p>«В дороге перестал работать стеклоподъёмник, очень быстро разобрались в чём дело и починили. На мой взгляд немного дороговато, в остальном всё отлично».</p>
+          </article>
+
+          <article class="review-card glass-card" data-tilt>
+            <div class="review-top">
+              <h3>Polinka</h3>
+              <span>19 марта</span>
+            </div>
+            <p>«Быстро решили проблему с машиной! Очень мне помогли. Однозначно рекомендую!»</p>
+          </article>
+
+          <article class="review-card glass-card" data-tilt>
+            <div class="review-top">
+              <h3>Иван Коняшкин</h3>
+              <span>1 декабря 2025</span>
+            </div>
+            <p>«Нашли скрытое повреждение после старого ДТП. Теперь ничего не гремит, не стучит».</p>
+          </article>
+
+          <article class="review-card glass-card" data-tilt>
+            <div class="review-top">
+              <h3>Юрий</h3>
+              <span>1 декабря 2025</span>
+            </div>
+            <p>«Нашли где стучало, решили быстро и оперативно. Огромное спасибо Сергею, дал рекомендации на будущее».</p>
+          </article>
+
+          <article class="review-card glass-card" data-tilt>
+            <div class="review-top">
+              <h3>СВЕТИК Макарова</h3>
+              <span>12 декабря 2025</span>
+            </div>
+            <p>«Ребята поменяли масло, фильтра, быстро и качественно. Рекомендую!»</p>
+          </article>
+
+          <article class="review-card glass-card" data-tilt>
+            <div class="review-top">
+              <h3>Клиент Яндекс Карт</h3>
+              <span>30 ноября 2025</span>
+            </div>
+            <p>«Порадовало что сами заказывают запчасти и не приходится бегать по всему городу. Так же есть электрик в сервисе».</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section detail-section" id="details" aria-labelledby="details-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Особенности</p>
+          <h2 id="details-title">Перед визитом понятно, подходит ли сервис</h2>
+          <p>Эти пункты помогают заранее понять, подходит ли сервис под вашу ситуацию.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card glass-card" data-tilt>
+            <h3>Парковка и запись есть на месте</h3>
+            <ul class="check-list">
+              <li>Парковка</li>
+              <li>Предварительная запись</li>
+              <li>Базовое сервисное обслуживание</li>
+              <li>Сервисное обслуживание</li>
+              <li>Кузовной ремонт</li>
+              <li>Сварочные работы</li>
+              <li>Ремонт коммерческого транспорта</li>
+            </ul>
+          </article>
+
+          <article class="feature-card glass-card" data-tilt>
+            <h3>Работают с легковыми и коммерческими авто</h3>
+            <p>В карточке перечислены отечественные, китайские, европейские, импортные, корейские, японские, легковые и коммерческие автомобили.</p>
+            <p>Замена масла указана для легковых авто.</p>
+          </article>
+
+          <article class="feature-card glass-card" data-tilt>
+            <h3>Оплата указана заранее</h3>
+            <p>В способах оплаты указаны электронные деньги и наличные.</p>
+          </article>
+        </div>
+
+        <details class="work-details glass-panel">
+          <summary>Показать полный список видов работ из карточки</summary>
+          <p>
+            Ремонт распредвала, ремонт шаровых опор, ремонт автомобильных люков, ремонт рулевого редуктора, ремонт системы охлаждения, раскоксовка, запчасти и комплектующие под заказ, ремонт сцепления, ремонт амортизаторов, установка дополнительного оборудования, ремонт ГБЦ, ремонт топливной системы, чистка форсунок, ремонт моста, замена ГРМ, компьютерная диагностика автомобиля, замена масла, ремонт автоэлектрики, полное сервисное обслуживание, ремонт карданных валов, промывка инжектора, ремонт двигателя, ремонт карбюраторов, ремонт гидроусилителя руля, ремонт тормозной системы, ремонт форсунок, ремонт ходовой части, восстановление рычагов, ремонт выхлопной системы.
+          </p>
+        </details>
+
+        <p class="accessibility-note">Информация о доступности для людей с инвалидностью в переданных данных не указана.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contact-grid">
+        <div class="section-heading contact-heading">
+          <p class="eyebrow">Контакты</p>
+          <h2 id="contacts-title">Адрес, график и карта доступны до записи</h2>
+          <p>Адрес, телефон и график совпадают с переданными данными карточки.</p>
+        </div>
+
+        <div class="contact-card glass-panel" data-tilt>
+          <dl class="contact-list">
+            <div>
+              <dt>Название</dt>
+              <dd>АвтоМиг</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+79205319860">+7 (920) 531-98-60</a></dd>
+            </div>
+            <div>
+              <dt>Адрес</dt>
+              <dd>Московская область, Электросталь, микрорайон Восточный</dd>
+            </div>
+            <div>
+              <dt>Яндекс Карты</dt>
+              <dd><a href="https://yandex.ru/maps/-/CPhzqTNr" target="_blank" rel="noopener">Открыть карточку</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hours-card glass-panel" aria-labelledby="hours-title" data-tilt>
+          <h3 id="hours-title">Работают ежедневно 10:00–22:00</h3>
+          <ul class="hours-list">
+            <li><span>Понедельник</span><strong>10:00–22:00</strong></li>
+            <li><span>Вторник</span><strong>10:00–22:00</strong></li>
+            <li><span>Среда</span><strong>10:00–22:00</strong></li>
+            <li><span>Четверг</span><strong>10:00–22:00</strong></li>
+            <li><span>Пятница, 12 июня</span><strong>10:00–22:00</strong></li>
+            <li><span>Суббота</span><strong>10:00–22:00</strong></li>
+            <li><span>Воскресенье</span><strong>10:00–22:00</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta" aria-labelledby="final-title">
+      <div class="container final-cta-inner glass-panel">
+        <div>
+          <p class="eyebrow">Следующий шаг</p>
+          <h2 id="final-title">Сервис увидит проблему до вашего приезда</h2>
+        </div>
+        <div class="final-actions">
+          <a class="btn btn-primary" href="#booking">Вернуться к форме</a>
+          <a class="btn btn-secondary" href="tel:+79205319860">Позвонить</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>АвтоМиг, Электросталь, микрорайон Восточный.</p>
+      <p>Данные страницы собраны из переданной карточки Яндекс Карт.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta glass-shell" aria-label="Быстрые действия">
+    <a class="btn btn-secondary" href="tel:+79205319860">Позвонить</a>
+    <a class="btn btn-primary" href="#booking">Записаться</a>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
